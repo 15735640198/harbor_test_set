@@ -1,0 +1,16 @@
+  
+   
+0. 测试 API 是否可访问
+curl https://api.openbitfun.com/v1/models -H "Authorization: Bearer sk-z9yS9C0ZPyJGiCol8AzSny0lY55f3b77cQ4J4U5Y8e7lCaF5"
+
+
+1. 获取windows镜像的命令<powershell>
+docker pull mcr.microsoft.com/windows/servercore:ltsc2022
+
+2. 测试模型
+URL = "https://api.openbitfun.com/v1"
+KEY = "sk-z9yS9C0ZPyJGiCol8AzSny0lY55f3b77cQ4J4U5Y8e7lCaF5"
+
+
+$env:OPENAI_API_KEY="sk-z9yS9C0ZPyJGiCol8AzSny0lY55f3b77cQ4J4U5Y8e7lCaF5"
+$env:OPENAI_BASE_URL="https://api.openbitfun.com/v1"
